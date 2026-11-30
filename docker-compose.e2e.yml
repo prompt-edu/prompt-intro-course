@@ -24,7 +24,7 @@
 services:
   # ── Keycloak ──────────────────────────────────────────────────────────────
   keycloak-db:
-    image: "postgres:15.19-alpine"
+    image: "postgres:19.0-alpine"
     container_name: prompt-intro-e2e-keycloak-db
     environment:
       - POSTGRES_USER=${KEYCLOAK_DB_USER}
@@ -90,7 +90,7 @@ services:
 
   # ── Core ──────────────────────────────────────────────────────────────────
   db:
-    image: "postgres:15.19-alpine"
+    image: "postgres:19.0-alpine"
     container_name: prompt-intro-e2e-db
     environment:
       - POSTGRES_USER=${DB_CORE_USER}
@@ -191,7 +191,7 @@ services:
 
   # ── Intro course (this repo) ───────────────────────────────────────────────
   db-intro-course:
-    image: "postgres:15.19-alpine"
+    image: "postgres:19.0-alpine"
     container_name: prompt-intro-e2e-db-intro-course
     environment:
       - POSTGRES_USER=${DB_INTRO_COURSE_USER}
