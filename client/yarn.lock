@@ -30,20 +30,20 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@biomejs/biome@npm:2.6.8":
-  version: 2.6.8
-  resolution: "@biomejs/biome@npm:2.6.8"
+"@biomejs/biome@npm:2.6.9":
+  version: 2.6.9
+  resolution: "@biomejs/biome@npm:2.6.9"
   dependencies:
-    "@biomejs/cli-android-arm64": "npm:2.6.8"
-    "@biomejs/cli-android-x64": "npm:2.6.8"
-    "@biomejs/cli-darwin-arm64": "npm:2.6.8"
-    "@biomejs/cli-darwin-x64": "npm:2.6.8"
-    "@biomejs/cli-linux-arm64": "npm:2.6.8"
-    "@biomejs/cli-linux-arm64-musl": "npm:2.6.8"
-    "@biomejs/cli-linux-x64": "npm:2.6.8"
-    "@biomejs/cli-linux-x64-musl": "npm:2.6.8"
-    "@biomejs/cli-win32-arm64": "npm:2.6.8"
-    "@biomejs/cli-win32-x64": "npm:2.6.8"
+    "@biomejs/cli-android-arm64": "npm:2.6.9"
+    "@biomejs/cli-android-x64": "npm:2.6.9"
+    "@biomejs/cli-darwin-arm64": "npm:2.6.9"
+    "@biomejs/cli-darwin-x64": "npm:2.6.9"
+    "@biomejs/cli-linux-arm64": "npm:2.6.9"
+    "@biomejs/cli-linux-arm64-musl": "npm:2.6.9"
+    "@biomejs/cli-linux-x64": "npm:2.6.9"
+    "@biomejs/cli-linux-x64-musl": "npm:2.6.9"
+    "@biomejs/cli-win32-arm64": "npm:2.6.9"
+    "@biomejs/cli-win32-x64": "npm:2.6.9"
   dependenciesMeta:
     "@biomejs/cli-android-arm64":
       optional: true
@@ -67,76 +67,76 @@ __metadata:
       optional: true
   bin:
     biome: bin/biome
-  checksum: 10c0/0a8e2a3ec88ca75221aaeef2bd0bd9ab5e50b405e1365c41078e52af6f97f17f57934998c3cc87d3212726155c3766b10eb65c992c539a465fce6efda2fc06d0
+  checksum: 10c0/99e748a06a55f574ab321c0e693bd89b72452b9b5762fbb600fc7a1e4fd1286da5667399f0fb09da81e5fc338e3b50a7b831579376e9980ba8bbac1a0985c4b4
   languageName: node
   linkType: hard
 
-"@biomejs/cli-android-arm64@npm:2.6.8":
-  version: 2.6.8
-  resolution: "@biomejs/cli-android-arm64@npm:2.6.8"
+"@biomejs/cli-android-arm64@npm:2.6.9":
+  version: 2.6.9
+  resolution: "@biomejs/cli-android-arm64@npm:2.6.9"
   conditions: os=android & cpu=arm64
   languageName: node
   linkType: hard
 
-"@biomejs/cli-android-x64@npm:2.6.8":
-  version: 2.6.8
-  resolution: "@biomejs/cli-android-x64@npm:2.6.8"
+"@biomejs/cli-android-x64@npm:2.6.9":
+  version: 2.6.9
+  resolution: "@biomejs/cli-android-x64@npm:2.6.9"
   conditions: os=android & cpu=x64
   languageName: node
   linkType: hard
 
-"@biomejs/cli-darwin-arm64@npm:2.6.8":
-  version: 2.6.8
-  resolution: "@biomejs/cli-darwin-arm64@npm:2.6.8"
+"@biomejs/cli-darwin-arm64@npm:2.6.9":
+  version: 2.6.9
+  resolution: "@biomejs/cli-darwin-arm64@npm:2.6.9"
   conditions: os=darwin & cpu=arm64
   languageName: node
   linkType: hard
 
-"@biomejs/cli-darwin-x64@npm:2.6.8":
-  version: 2.6.8
-  resolution: "@biomejs/cli-darwin-x64@npm:2.6.8"
+"@biomejs/cli-darwin-x64@npm:2.6.9":
+  version: 2.6.9
+  resolution: "@biomejs/cli-darwin-x64@npm:2.6.9"
   conditions: os=darwin & cpu=x64
   languageName: node
   linkType: hard
 
-"@biomejs/cli-linux-arm64-musl@npm:2.6.8":
-  version: 2.6.8
-  resolution: "@biomejs/cli-linux-arm64-musl@npm:2.6.8"
+"@biomejs/cli-linux-arm64-musl@npm:2.6.9":
+  version: 2.6.9
+  resolution: "@biomejs/cli-linux-arm64-musl@npm:2.6.9"
   conditions: os=linux & cpu=arm64 & libc=musl
   languageName: node
   linkType: hard
 
-"@biomejs/cli-linux-arm64@npm:2.6.8":
-  version: 2.6.8
-  resolution: "@biomejs/cli-linux-arm64@npm:2.6.8"
+"@biomejs/cli-linux-arm64@npm:2.6.9":
+  version: 2.6.9
+  resolution: "@biomejs/cli-linux-arm64@npm:2.6.9"
   conditions: os=linux & cpu=arm64 & libc=glibc
   languageName: node
   linkType: hard
 
-"@biomejs/cli-linux-x64-musl@npm:2.6.8":
-  version: 2.6.8
-  resolution: "@biomejs/cli-linux-x64-musl@npm:2.6.8"
+"@biomejs/cli-linux-x64-musl@npm:2.6.9":
+  version: 2.6.9
+  resolution: "@biomejs/cli-linux-x64-musl@npm:2.6.9"
   conditions: os=linux & cpu=x64 & libc=musl
   languageName: node
   linkType: hard
 
-"@biomejs/cli-linux-x64@npm:2.6.8":
-  version: 2.6.8
-  resolution: "@biomejs/cli-linux-x64@npm:2.6.8"
+"@biomejs/cli-linux-x64@npm:2.6.9":
+  version: 2.6.9
+  resolution: "@biomejs/cli-linux-x64@npm:2.6.9"
   conditions: os=linux & cpu=x64 & libc=glibc
   languageName: node
   linkType: hard
 
-"@biomejs/cli-win32-arm64@npm:2.6.8":
-  version: 2.6.8
-  resolution: "@biomejs/cli-win32-arm64@npm:2.6.8"
+"@biomejs/cli-win32-arm64@npm:2.6.9":
+  version: 2.6.9
+  resolution: "@biomejs/cli-win32-arm64@npm:2.6.9"
   conditions: os=win32 & cpu=arm64
   languageName: node
   linkType: hard
 
-"@biomejs/cli-win32-x64@npm:2.6.8":
-  version: 2.6.8
-  resolution: "@biomejs/cli-win32-x64@npm:2.6.8"
+"@biomejs/cli-win32-x64@npm:2.6.9":
+  version: 2.6.9
+  resolution: "@biomejs/cli-win32-x64@npm:2.6.9"
   conditions: os=win32 & cpu=x64
   languageName: node
   linkType: hard
@@ -1020,7 +1020,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@hookform/resolvers@npm:^7.0.6, @hookform/resolvers@npm:^7.0.7":
+"@hookform/resolvers@npm:^7.0.6":
   version: 7.0.9
   resolution: "@hookform/resolvers@npm:7.0.9"
   dependencies:
@@ -1101,6 +1101,87 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@hookform/resolvers@npm:^7.0.9":
+  version: 7.0.10
+  resolution: "@hookform/resolvers@npm:7.0.10"
+  dependencies:
+    "@standard-schema/utils": "npm:^0.3.0"
+  peerDependencies:
+    "@standard-schema/spec": ^1.0.0
+    "@vinejs/vine": ^2.0.0 || ^3.0.0 || ^4.0.0
+    ajv: ^8.12.0
+    ajv-errors: ^3.0.0
+    ajv-formats: ^2.1.1 || ^3.0.0
+    arktype: ^2.0.0 || ^3.0.0
+    ata-validator: ^1.23.0
+    class-transformer: ">=0.4.0"
+    class-validator: ">=0.12.0"
+    computed-types: ^1.0.0
+    effect: ^4.0.0
+    fluentvalidation-ts: ^3.0.0 || ^4.0.0 || ^5.0.0
+    fp-ts: ^2.7.0
+    io-ts: ^2.0.0
+    joi: ^17.0.0 || ^18.0.0
+    nope-validator: ">=0.12.0"
+    react-hook-form: ^7.55.0
+    superstruct: ">=0.12.0"
+    typanion: ^3.3.2
+    typebox: ^1.0.0
+    valibot: ">=0.31.0 || ^1.0.0-beta.4 || ^1.0.0-rc"
+    vest: ">=6.0.0"
+    yup: ^1.0.0
+    zod: ^3.25.0 || ^4.0.0
+  peerDependenciesMeta:
+    "@standard-schema/spec":
+      optional: true
+    "@vinejs/vine":
+      optional: true
+    ajv:
+      optional: true
+    ajv-errors:
+      optional: true
+    ajv-formats:
+      optional: true
+    arktype:
+      optional: true
+    ata-validator:
+      optional: true
+    class-transformer:
+      optional: true
+    class-validator:
+      optional: true
+    computed-types:
+      optional: true
+    effect:
+      optional: true
+    fluentvalidation-ts:
+      optional: true
+    fp-ts:
+      optional: true
+    io-ts:
+      optional: true
+    joi:
+      optional: true
+    nope-validator:
+      optional: true
+    superstruct:
+      optional: true
+    typanion:
+      optional: true
+    typebox:
+      optional: true
+    valibot:
+      optional: true
+    vest:
+      optional: true
+    yup:
+      optional: true
+    zod:
+      optional: true
+  checksum: 10c0/4aa057fdf35d4b555d12bb57840d008f01b8a2b19b88688d979c18db90a26e90cf0407369856083b56019d1201454c37ebe3a48d8b8ac7652f0f0c33d434ffc7
+  languageName: node
+  linkType: hard
+
 "@isaacs/fs-minipass@npm:^4.0.0":
   version: 4.0.1
   resolution: "@isaacs/fs-minipass@npm:4.0.1"
@@ -1161,59 +1242,59 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@module-federation/error-codes@npm:2.9.3":
-  version: 2.9.3
-  resolution: "@module-federation/error-codes@npm:2.9.3"
-  checksum: 10c0/1aa4f0ac7d7e2c6e20dcf44039928932a069d8919107b6f3d5a718230c3c4247a10821e90bb5dbe2bc4bbee73a6b200596c07205f73e802840cb9e7421ddd74a
+"@module-federation/error-codes@npm:2.9.6":
+  version: 2.9.6
+  resolution: "@module-federation/error-codes@npm:2.9.6"
+  checksum: 10c0/afda5bb65330f76685fedee631feef3cd58e579885a00e18640ca5d4f0f2ae45797ca84ec7b5cc1b372b3cf8656b8b0c467556e7507c485fbdcce17eac163590
   languageName: node
   linkType: hard
 
-"@module-federation/runtime-core@npm:2.9.3":
-  version: 2.9.3
-  resolution: "@module-federation/runtime-core@npm:2.9.3"
+"@module-federation/runtime-core@npm:2.9.6":
+  version: 2.9.6
+  resolution: "@module-federation/runtime-core@npm:2.9.6"
   dependencies:
-    "@module-federation/error-codes": "npm:2.9.3"
-    "@module-federation/sdk": "npm:2.9.3"
-  checksum: 10c0/9c6aac5570a223913d6c1325ad4b9c0a2a728ac65190b0ccb6e2e512f6afcae9eb861b0b63fe7d713754f67108303a8ed64acc0369e19276cf513bc752c1666e
+    "@module-federation/error-codes": "npm:2.9.6"
+    "@module-federation/sdk": "npm:2.9.6"
+  checksum: 10c0/84d3656da6bdccd2952766d6b1812959fe93aea42d86de2a3d67b91ac9378b80b9eda3695e39d9737480dce3897910991bf6550ddba1cd9eb1d40ed887b1c1ca
   languageName: node
   linkType: hard
 
-"@module-federation/runtime-tools@npm:^2.9.3":
-  version: 2.9.3
-  resolution: "@module-federation/runtime-tools@npm:2.9.3"
+"@module-federation/runtime-tools@npm:^2.9.4":
+  version: 2.9.6
+  resolution: "@module-federation/runtime-tools@npm:2.9.6"
   dependencies:
-    "@module-federation/runtime": "npm:2.9.3"
-    "@module-federation/webpack-bundler-runtime": "npm:2.9.3"
-  checksum: 10c0/04588e523fa66bbee8c265d2181f2900fd73d469963e5910579c71ed2957b6d8bd317224ea01b4de6cca686038698edaabc99a9765aa94c30f47021a3bfd463d
+    "@module-federation/runtime": "npm:2.9.6"
+    "@module-federation/webpack-bundler-runtime": "npm:2.9.6"
+  checksum: 10c0/cae4b3b5e4d9370d5cb211782e5710bea6c3a00279ca77b25dd4fa5f6c1cc959b3145fe0e1467c72f0d912854fe3218b26629fcd43e4731ab02ec021d675013d
   languageName: node
   linkType: hard
 
-"@module-federation/runtime@npm:2.9.3":
-  version: 2.9.3
-  resolution: "@module-federation/runtime@npm:2.9.3"
+"@module-federation/runtime@npm:2.9.6":
+  version: 2.9.6
+  resolution: "@module-federation/runtime@npm:2.9.6"
   dependencies:
-    "@module-federation/error-codes": "npm:2.9.3"
-    "@module-federation/runtime-core": "npm:2.9.3"
-    "@module-federation/sdk": "npm:2.9.3"
-  checksum: 10c0/cf2dd73d078720d30850770907817603df284e1855c02dd435183b04b848b3b1556207479812a4e1e1ce01dea37792e39279bc8b4aa056d93465f05327b20575
+    "@module-federation/error-codes": "npm:2.9.6"
+    "@module-federation/runtime-core": "npm:2.9.6"
+    "@module-federation/sdk": "npm:2.9.6"
+  checksum: 10c0/d635f88ba0c18f4bbd3c2f7a6332b345759c9d34ffe753ed04429c82b2b7b58d767056d29313e9cb898297277f281fd0480eeb19d2848eb920f3b823fee52c90
   languageName: node
   linkType: hard
 
-"@module-federation/sdk@npm:2.9.3":
-  version: 2.9.3
-  resolution: "@module-federation/sdk@npm:2.9.3"
-  checksum: 10c0/82584160ea309c6cae4055002390af5a84f38bf46025bbb264e7b4e1dbe82b42d0af93c80abeee2d9d8d136ddb0a4119940da413c4471b363c4b6d8b19424fb5
+"@module-federation/sdk@npm:2.9.6":
+  version: 2.9.6
+  resolution: "@module-federation/sdk@npm:2.9.6"
+  checksum: 10c0/be055f1a0eb8990daba48c0229b36c1e0e704e8293b424b39acf8bdb957481b50edef4a23811b473d03d452a8e600e7809e462f369adcfb6514faa621b06d2c8
   languageName: node
   linkType: hard
 
-"@module-federation/webpack-bundler-runtime@npm:2.9.3":
-  version: 2.9.3
-  resolution: "@module-federation/webpack-bundler-runtime@npm:2.9.3"
+"@module-federation/webpack-bundler-runtime@npm:2.9.6":
+  version: 2.9.6
+  resolution: "@module-federation/webpack-bundler-runtime@npm:2.9.6"
   dependencies:
-    "@module-federation/error-codes": "npm:2.9.3"
-    "@module-federation/runtime": "npm:2.9.3"
-    "@module-federation/sdk": "npm:2.9.3"
-  checksum: 10c0/04357b7ff0c224be33dc8a49bb6f881d0c992e483727b4b3b3ee8ac74fdd4eaf219015efa45ad0cc3d8ccac774417cd7719479febdc69a073f778a719feaf79b
+    "@module-federation/error-codes": "npm:2.9.6"
+    "@module-federation/runtime": "npm:2.9.6"
+    "@module-federation/sdk": "npm:2.9.6"
+  checksum: 10c0/d2eb974e291bf4c1f4288363f5374793d92de0ba908e203de7bec6c36d1a9a465412d6d3ef82172d3bd8e0a1fb4752a54b70578384a7e4ce08c9760d22f1d71e
   languageName: node
   linkType: hard
 
@@ -2606,79 +2687,79 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@rspack/binding-darwin-arm64@npm:2.3.4":
-  version: 2.3.4
-  resolution: "@rspack/binding-darwin-arm64@npm:2.3.4"
+"@rspack/binding-darwin-arm64@npm:2.3.6":
+  version: 2.3.6
+  resolution: "@rspack/binding-darwin-arm64@npm:2.3.6"
   conditions: os=darwin & cpu=arm64
   languageName: node
   linkType: hard
 
-"@rspack/binding-darwin-x64@npm:2.3.4":
-  version: 2.3.4
-  resolution: "@rspack/binding-darwin-x64@npm:2.3.4"
+"@rspack/binding-darwin-x64@npm:2.3.6":
+  version: 2.3.6
+  resolution: "@rspack/binding-darwin-x64@npm:2.3.6"
   conditions: os=darwin & cpu=x64
   languageName: node
   linkType: hard
 
-"@rspack/binding-linux-arm64-gnu@npm:2.3.4":
-  version: 2.3.4
-  resolution: "@rspack/binding-linux-arm64-gnu@npm:2.3.4"
+"@rspack/binding-linux-arm64-gnu@npm:2.3.6":
+  version: 2.3.6
+  resolution: "@rspack/binding-linux-arm64-gnu@npm:2.3.6"
   conditions: os=linux & cpu=arm64 & libc=glibc
   languageName: node
   linkType: hard
 
-"@rspack/binding-linux-arm64-musl@npm:2.3.4":
-  version: 2.3.4
-  resolution: "@rspack/binding-linux-arm64-musl@npm:2.3.4"
+"@rspack/binding-linux-arm64-musl@npm:2.3.6":
+  version: 2.3.6
+  resolution: "@rspack/binding-linux-arm64-musl@npm:2.3.6"
   conditions: os=linux & cpu=arm64 & libc=musl
   languageName: node
   linkType: hard
 
-"@rspack/binding-linux-ppc64-gnu@npm:2.3.4":
-  version: 2.3.4
-  resolution: "@rspack/binding-linux-ppc64-gnu@npm:2.3.4"
+"@rspack/binding-linux-ppc64-gnu@npm:2.3.6":
+  version: 2.3.6
+  resolution: "@rspack/binding-linux-ppc64-gnu@npm:2.3.6"
   conditions: os=linux & cpu=ppc64 & libc=glibc
   languageName: node
   linkType: hard
 
-"@rspack/binding-linux-riscv64-gnu@npm:2.3.4":
-  version: 2.3.4
-  resolution: "@rspack/binding-linux-riscv64-gnu@npm:2.3.4"
+"@rspack/binding-linux-riscv64-gnu@npm:2.3.6":
+  version: 2.3.6
+  resolution: "@rspack/binding-linux-riscv64-gnu@npm:2.3.6"
   conditions: os=linux & cpu=riscv64 & libc=glibc
   languageName: node
   linkType: hard
 
-"@rspack/binding-linux-riscv64-musl@npm:2.3.4":
-  version: 2.3.4
-  resolution: "@rspack/binding-linux-riscv64-musl@npm:2.3.4"
+"@rspack/binding-linux-riscv64-musl@npm:2.3.6":
+  version: 2.3.6
+  resolution: "@rspack/binding-linux-riscv64-musl@npm:2.3.6"
   conditions: os=linux & cpu=riscv64 & libc=musl
   languageName: node
   linkType: hard
 
-"@rspack/binding-linux-s390x-gnu@npm:2.3.4":
-  version: 2.3.4
-  resolution: "@rspack/binding-linux-s390x-gnu@npm:2.3.4"
+"@rspack/binding-linux-s390x-gnu@npm:2.3.6":
+  version: 2.3.6
+  resolution: "@rspack/binding-linux-s390x-gnu@npm:2.3.6"
   conditions: os=linux & cpu=s390x & libc=glibc
   languageName: node
   linkType: hard
 
-"@rspack/binding-linux-x64-gnu@npm:2.3.4":
-  version: 2.3.4
-  resolution: "@rspack/binding-linux-x64-gnu@npm:2.3.4"
+"@rspack/binding-linux-x64-gnu@npm:2.3.6":
+  version: 2.3.6
+  resolution: "@rspack/binding-linux-x64-gnu@npm:2.3.6"
   conditions: os=linux & cpu=x64 & libc=glibc
   languageName: node
   linkType: hard
 
-"@rspack/binding-linux-x64-musl@npm:2.3.4":
-  version: 2.3.4
-  resolution: "@rspack/binding-linux-x64-musl@npm:2.3.4"
+"@rspack/binding-linux-x64-musl@npm:2.3.6":
+  version: 2.3.6
+  resolution: "@rspack/binding-linux-x64-musl@npm:2.3.6"
   conditions: os=linux & cpu=x64 & libc=musl
   languageName: node
   linkType: hard
 
-"@rspack/binding-wasm32-wasi@npm:2.3.4":
-  version: 2.3.4
-  resolution: "@rspack/binding-wasm32-wasi@npm:2.3.4"
+"@rspack/binding-wasm32-wasi@npm:2.3.6":
+  version: 2.3.6
+  resolution: "@rspack/binding-wasm32-wasi@npm:2.3.6"
   dependencies:
     "@emnapi/core": "npm:2.0.0-beta.3"
     "@emnapi/runtime": "npm:2.0.0-beta.3"
@@ -2687,45 +2768,45 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@rspack/binding-win32-arm64-msvc@npm:2.3.4":
-  version: 2.3.4
-  resolution: "@rspack/binding-win32-arm64-msvc@npm:2.3.4"
+"@rspack/binding-win32-arm64-msvc@npm:2.3.6":
+  version: 2.3.6
+  resolution: "@rspack/binding-win32-arm64-msvc@npm:2.3.6"
   conditions: os=win32 & cpu=arm64
   languageName: node
   linkType: hard
 
-"@rspack/binding-win32-ia32-msvc@npm:2.3.4":
-  version: 2.3.4
-  resolution: "@rspack/binding-win32-ia32-msvc@npm:2.3.4"
+"@rspack/binding-win32-ia32-msvc@npm:2.3.6":
+  version: 2.3.6
+  resolution: "@rspack/binding-win32-ia32-msvc@npm:2.3.6"
   conditions: os=win32 & cpu=ia32
   languageName: node
   linkType: hard
 
-"@rspack/binding-win32-x64-msvc@npm:2.3.4":
-  version: 2.3.4
-  resolution: "@rspack/binding-win32-x64-msvc@npm:2.3.4"
+"@rspack/binding-win32-x64-msvc@npm:2.3.6":
+  version: 2.3.6
+  resolution: "@rspack/binding-win32-x64-msvc@npm:2.3.6"
   conditions: os=win32 & cpu=x64
   languageName: node
   linkType: hard
 
-"@rspack/binding@npm:2.3.4":
-  version: 2.3.4
-  resolution: "@rspack/binding@npm:2.3.4"
+"@rspack/binding@npm:2.3.6":
+  version: 2.3.6
+  resolution: "@rspack/binding@npm:2.3.6"
   dependencies:
-    "@rspack/binding-darwin-arm64": "npm:2.3.4"
-    "@rspack/binding-darwin-x64": "npm:2.3.4"
-    "@rspack/binding-linux-arm64-gnu": "npm:2.3.4"
-    "@rspack/binding-linux-arm64-musl": "npm:2.3.4"
-    "@rspack/binding-linux-ppc64-gnu": "npm:2.3.4"
-    "@rspack/binding-linux-riscv64-gnu": "npm:2.3.4"
-    "@rspack/binding-linux-riscv64-musl": "npm:2.3.4"
-    "@rspack/binding-linux-s390x-gnu": "npm:2.3.4"
-    "@rspack/binding-linux-x64-gnu": "npm:2.3.4"
-    "@rspack/binding-linux-x64-musl": "npm:2.3.4"
-    "@rspack/binding-wasm32-wasi": "npm:2.3.4"
-    "@rspack/binding-win32-arm64-msvc": "npm:2.3.4"
-    "@rspack/binding-win32-ia32-msvc": "npm:2.3.4"
-    "@rspack/binding-win32-x64-msvc": "npm:2.3.4"
+    "@rspack/binding-darwin-arm64": "npm:2.3.6"
+    "@rspack/binding-darwin-x64": "npm:2.3.6"
+    "@rspack/binding-linux-arm64-gnu": "npm:2.3.6"
+    "@rspack/binding-linux-arm64-musl": "npm:2.3.6"
+    "@rspack/binding-linux-ppc64-gnu": "npm:2.3.6"
+    "@rspack/binding-linux-riscv64-gnu": "npm:2.3.6"
+    "@rspack/binding-linux-riscv64-musl": "npm:2.3.6"
+    "@rspack/binding-linux-s390x-gnu": "npm:2.3.6"
+    "@rspack/binding-linux-x64-gnu": "npm:2.3.6"
+    "@rspack/binding-linux-x64-musl": "npm:2.3.6"
+    "@rspack/binding-wasm32-wasi": "npm:2.3.6"
+    "@rspack/binding-win32-arm64-msvc": "npm:2.3.6"
+    "@rspack/binding-win32-ia32-msvc": "npm:2.3.6"
+    "@rspack/binding-win32-x64-msvc": "npm:2.3.6"
   dependenciesMeta:
     "@rspack/binding-darwin-arm64":
       optional: true
@@ -2755,13 +2836,13 @@ __metadata:
       optional: true
     "@rspack/binding-win32-x64-msvc":
       optional: true
-  checksum: 10c0/14577b02faae746247058501bdececeaeea4543476cdd0e5ce9068d118a9017ad01c945362ddde8be8e7e011c79041a302edd4d49064f679c8aad7ea8f9dacfd
+  checksum: 10c0/35f5829fb4daa1d14af032603ffec25e501fa1993c6db1f6532ffcb9caf4fc7463a37a78b29521aefe4f11d7f427c90a0532d222c3808d0dbc9fc1a8e54c8741
   languageName: node
   linkType: hard
 
-"@rspack/cli@npm:^2.3.3":
-  version: 2.3.4
-  resolution: "@rspack/cli@npm:2.3.4"
+"@rspack/cli@npm:^2.3.4":
+  version: 2.3.6
+  resolution: "@rspack/cli@npm:2.3.6"
   peerDependencies:
     "@rspack/core": ^2.3.0-0
     "@rspack/dev-server": ^2.0.0-0
@@ -2770,15 +2851,15 @@ __metadata:
       optional: true
   bin:
     rspack: ./bin/rspack.js
-  checksum: 10c0/b4ba6950dfe1bc83cb3ebab81c9e471d212abd04b9ee04ca99a3ddb7e08655c39b34bc51e9175dd0065e1cad41d2d2d8cbe9e24c5a420b594974757159821d5b
+  checksum: 10c0/b16d9397e51de9e6a96cd0dd7045ff8131d7cd465f197e385c7597d0faeae4a79c4141797923967a18ccaa2d3fe85a5f07de3989c4bab468cf0bcc80beb247a8
   languageName: node
   linkType: hard
 
-"@rspack/core@npm:^2.3.3":
-  version: 2.3.4
-  resolution: "@rspack/core@npm:2.3.4"
+"@rspack/core@npm:^2.3.4":
+  version: 2.3.6
+  resolution: "@rspack/core@npm:2.3.6"
   dependencies:
-    "@rspack/binding": "npm:2.3.4"
+    "@rspack/binding": "npm:2.3.6"
   peerDependencies:
     "@module-federation/runtime-tools": ^0.24.1 || ^2.0.0
     "@swc/helpers": ^0.5.23
@@ -2787,7 +2868,7 @@ __metadata:
       optional: true
     "@swc/helpers":
       optional: true
-  checksum: 10c0/0c6bc2ad5c61c886ae6093e1891479cc269d81d981419d93858e8f4b9666afede3c037443f98f897e4080a651deabcaffa55f485ee4496a69041bca6cd096114
+  checksum: 10c0/02113cc69cb5cd69a3d4ce1e783b0d46053b9d1321d8c4a4b98732f3b9cacab57d697db851cd45ae6d2bf32f6435508afd2937d648652225cc2c8c263f168d39
   languageName: node
   linkType: hard
 
@@ -2803,9 +2884,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@rspack/dev-server@npm:^2.2.2":
-  version: 2.2.2
-  resolution: "@rspack/dev-server@npm:2.2.2"
+"@rspack/dev-server@npm:^2.2.3":
+  version: 2.2.3
+  resolution: "@rspack/dev-server@npm:2.2.3"
   dependencies:
     "@rspack/dev-middleware": "npm:^2.0.6"
   peerDependencies:
@@ -2814,7 +2895,7 @@ __metadata:
   peerDependenciesMeta:
     selfsigned:
       optional: true
-  checksum: 10c0/cb9f03cf6645805bac79ff4b05086477c6d1b4c388796862afe45abddbdbe49e24cb8af802e2c6e85f8f0d98ae80fd7ec55e7bdcd409a58757ea1ed7a9ee5c1d
+  checksum: 10c0/c59b554fd22b5ca311ddd1952f0e439135da24097ca59da55fd4b59e44a243628db77f072cb726fdfad716898df9586c693f58c9fb5fe8e88447c7ae1232e291
   languageName: node
   linkType: hard
 
@@ -3003,7 +3084,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@tanstack/react-query@npm:^5.108.1":
+"@tanstack/react-query@npm:^5.108.4":
   version: 5.108.4
   resolution: "@tanstack/react-query@npm:5.108.4"
   dependencies:
@@ -3618,12 +3699,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@types/node@npm:^26.6.6":
-  version: 26.6.6
-  resolution: "@types/node@npm:26.6.6"
+"@types/node@npm:^26.6.11":
+  version: 26.6.11
+  resolution: "@types/node@npm:26.6.11"
   dependencies:
     undici-types: "npm:~8.9.0"
-  checksum: 10c0/5cb63f644f6e85a257a9cd2403cbcbe196760e2a35fd3ec9fb8b5cff663e14cc832b198cc17b53f870a2e30900ed45a1fb3f53e6589aba26b8e8c484aa672053
+  checksum: 10c0/9771f1140557ee98f65de05fdc50a4da8d0e602bbbedf206b41f679f95fb52c9a39d854ad813dc3e4f1fb9a4c22f1b4d324607eb299670c515d3ab093701e815
   languageName: node
   linkType: hard
 
@@ -3654,12 +3735,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@types/react@npm:^19.3.0":
-  version: 19.3.0
-  resolution: "@types/react@npm:19.3.0"
+"@types/react@npm:^19.3.3":
+  version: 19.3.3
+  resolution: "@types/react@npm:19.3.3"
   dependencies:
     csstype: "npm:^3.2.2"
-  checksum: 10c0/fbcabf303f935ca9f36ed2dcf81751cf84744098c5a683c8a62a0fa7edd31714b48d5c46b12fd0014f7f2dfe4d9ec6de428a850748eec719a70294e51029551b
+  checksum: 10c0/b435951e715578f769df747431bcdd95e07b93238008365622b76d46e3ec76235c869d3007b2ea9063c30f05c35dc3baa2d9833bf09c3faf1e548f0e028f79ec
   languageName: node
   linkType: hard
 
@@ -4868,20 +4949,20 @@ __metadata:
   version: 0.0.0-use.local
   resolution: "intro_course_developer_component@workspace:."
   dependencies:
-    "@biomejs/biome": "npm:2.6.8"
-    "@hookform/resolvers": "npm:^7.0.7"
-    "@module-federation/runtime-tools": "npm:^2.9.3"
-    "@rspack/cli": "npm:^2.3.3"
-    "@rspack/core": "npm:^2.3.3"
-    "@rspack/dev-server": "npm:^2.2.2"
+    "@biomejs/biome": "npm:2.6.9"
+    "@hookform/resolvers": "npm:^7.0.9"
+    "@module-federation/runtime-tools": "npm:^2.9.4"
+    "@rspack/cli": "npm:^2.3.4"
+    "@rspack/core": "npm:^2.3.4"
+    "@rspack/dev-server": "npm:^2.2.3"
     "@tailwindcss/postcss": "npm:^4.3.5"
-    "@tanstack/react-query": "npm:^5.108.1"
+    "@tanstack/react-query": "npm:^5.108.4"
     "@tanstack/react-table": "npm:^9.3.1"
     "@tumaet/prompt-shared-state": "npm:^1.5.1"
     "@tumaet/prompt-ui-components": "npm:^1.13.0"
     "@types/file-saver": "npm:^2.0.7"
-    "@types/node": "npm:^26.6.6"
-    "@types/react": "npm:^19.3.0"
+    "@types/node": "npm:^26.6.11"
+    "@types/react": "npm:^19.3.3"
     "@types/react-dom": "npm:^19.3.0"
     "@types/react-is": "npm:^19.3.0"
     axios: "npm:^1.21.1"
@@ -4890,14 +4971,14 @@ __metadata:
     file-saver: "npm:^2.0.5"
     i18n-iso-countries: "npm:^7.14.0"
     js-sha256: "npm:^1.1.0"
-    lucide-react: "npm:^1.77.0"
-    postcss: "npm:^8.5.33"
-    postcss-loader: "npm:8.2.1"
+    lucide-react: "npm:^1.83.0"
+    postcss: "npm:^8.5.34"
+    postcss-loader: "npm:8.2.2"
     react: "npm:^19.3.1"
     react-dom: "npm:^19.3.1"
     react-hook-form: "npm:^7.92.0"
     react-is: "npm:^19.3.1"
-    react-router-dom: "npm:^7.18.6"
+    react-router-dom: "npm:^7.18.7"
     style-loader: "npm:^4.0.0"
     tailwind-merge: "npm:^3.7.1"
     tailwindcss: "npm:^4.3.5"
@@ -5162,7 +5243,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"lucide-react@npm:^1.73.0, lucide-react@npm:^1.77.0":
+"lucide-react@npm:^1.73.0":
   version: 1.81.0
   resolution: "lucide-react@npm:1.81.0"
   peerDependencies:
@@ -5172,6 +5253,19 @@ __metadata:
     "@types/react":
       optional: true
   checksum: 10c0/67443e6a69852dfe11d690ad8feabc13e1232876189c5cfa618bdfbd0a89dc1f3f601383fd174da674d301a7c681c16a6193e05ef2050a40deaea5237e6fd25b
+  languageName: node
+  linkType: hard
+
+"lucide-react@npm:^1.83.0":
+  version: 1.87.0
+  resolution: "lucide-react@npm:1.87.0"
+  peerDependencies:
+    "@types/react": "*"
+    react: ^16.5.1 || ^17.0.0 || ^18.0.0 || ^19.0.0
+  peerDependenciesMeta:
+    "@types/react":
+      optional: true
+  checksum: 10c0/8f0e2e0e9cd210c1ce730dddc3384192f7f620ef7f7e98c2b1f07c489c30f41d6b607063bf6e851594d37eeaf40fd36974385ea4b153e2991a34822567d23deb
   languageName: node
   linkType: hard
 
@@ -5696,9 +5790,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"postcss-loader@npm:8.2.1":
-  version: 8.2.1
-  resolution: "postcss-loader@npm:8.2.1"
+"postcss-loader@npm:8.2.2":
+  version: 8.2.2
+  resolution: "postcss-loader@npm:8.2.2"
   dependencies:
     cosmiconfig: "npm:^9.0.0"
     jiti: "npm:^2.5.1"
@@ -5712,7 +5806,7 @@ __metadata:
       optional: true
     webpack:
       optional: true
-  checksum: 10c0/8ef4687f05972a85b4ad8e714f692fceec16f334d99edaa09c222dc08d01afcdcf7bed2b3a45f7888900cb9fd3324b9741d98ce694e33e87bebdc038dd17e30b
+  checksum: 10c0/14db3626993fc653f0667ab1f36abd9c97facbbac5f13b664ccf7e321a5b63dd49e7ad9c2032cdcc4b4f89ba7d7c8652d3bf3add0c95539d1649c6e790961cc5
   languageName: node
   linkType: hard
 
@@ -5988,6 +6082,17 @@ __metadata:
     picocolors: "npm:^1.1.1"
     source-map-js: "npm:^1.2.2"
   checksum: 10c0/8711c5ad32a798813ae52dd51024881915ecc6171030f9cc1d3766d1969da20ade4cf71a645d7e54668cb45cb9622eac938dc1ce91fe1f9a0fa5f0bc8cbaa05a
+  languageName: node
+  linkType: hard
+
+"postcss@npm:^8.5.34":
+  version: 8.5.34
+  resolution: "postcss@npm:8.5.34"
+  dependencies:
+    nanoid: "npm:^3.3.20"
+    picocolors: "npm:^1.1.1"
+    source-map-js: "npm:^1.2.4"
+  checksum: 10c0/8345019777ceeda8c4a9b8c3155840b591ebb63e1b659762f9ea88f897b3d29dd1d0915fca9359704a515b6d49c3a0761ec77a13d469090979c3b405699960d0
   languageName: node
   linkType: hard
 
@@ -6314,7 +6419,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"react-router-dom@npm:^7.18.6":
+"react-router-dom@npm:^7.18.7":
   version: 7.18.7
   resolution: "react-router-dom@npm:7.18.7"
   dependencies:
@@ -6564,6 +6669,13 @@ __metadata:
   version: 1.2.2
   resolution: "source-map-js@npm:1.2.2"
   checksum: 10c0/d5d6dec62266834f83dd4f8a2606a196fb1a006ca5d53b0ef80ee513b7eba2f4e2ae241f4bc129ae7e9b80dea24f6e3d92b446b7e6e96be7653cab8888168a94
+  languageName: node
+  linkType: hard
+
+"source-map-js@npm:^1.2.4":
+  version: 1.3.0
+  resolution: "source-map-js@npm:1.3.0"
+  checksum: 10c0/c74634dba914a96d6da21a7adb0a9830f5c42d23e9f63ab7d07d13c1668ea152544ae5ea84de0b111e8c7f1830beb6293587c5649c7e896cb06743b23aba4545
   languageName: node
   linkType: hard
 
