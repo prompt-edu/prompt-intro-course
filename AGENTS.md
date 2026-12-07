@@ -92,7 +92,7 @@ Commonly relevant variables from `.env.template`:
 - Runtime/URLs: `CORE_HOST`, `SERVER_CORE_HOST`, `SERVER_IMAGE_TAG`, `CLIENT_IMAGE_TAG`
 - DB: `DB_NAME`, `DB_USER`, `DB_PASSWORD` (plus host/port defaults in server)
 - Auth: `KEYCLOAK_HOST`, `KEYCLOAK_REALM_NAME`, `KEYCLOAK_AUTHORIZED_PARTY`, `KEYCLOAK_CLIENT_ID`
-- Integrations: `GITLAB_ACCESS_TOKEN`, `SENTRY_DSN`
+- Integrations: `GITLAB_ACCESS_TOKEN`
 
 Server defaults are resolved in `server/utils/getEnv.go` and `server/main.go`.
 
