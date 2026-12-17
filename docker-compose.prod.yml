@@ -30,7 +30,6 @@ services:
       - APPLE_ISSUER_ID=${APPLE_ISSUER_ID:-}
       - APPLE_KEY_ID=${APPLE_KEY_ID:-}
       - APPLE_PRIVATE_KEY_B64=${APPLE_PRIVATE_KEY_B64:-}
-      - SENTRY_DSN=${SENTRY_DSN}
     labels:
       - "traefik.enable=true"
       - "traefik.http.routers.intro-course-api-standalone.rule=Host(`${CORE_HOST}`) && PathPrefix(`/intro-course/api`)"

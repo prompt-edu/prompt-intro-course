@@ -8,9 +8,6 @@ import (
 	"strings"
 	"time"
 
-	"github.com/getsentry/sentry-go"
-	sentrygin "github.com/getsentry/sentry-go/gin"
-	sentrylogrus "github.com/getsentry/sentry-go/logrus"
 	"github.com/gin-gonic/gin"
 	"github.com/jackc/pgx/v5/pgxpool"
 	"github.com/prompt-edu/prompt-intro-course/server/config"
@@ -50,54 +47,6 @@ func runMigrations(databaseURL string) {
 	}
 }
 
-func initSentry() {
-	sentryDsn := utils.GetEnv("SENTRY_DSN", utils.GetEnv("SENTRY_DSN_INTRO_COURSE", ""))
-	if sentryDsn == "" {
-		log.Info("Sentry DSN not configured, skipping initialization")
-		return
-	}
-
-	transport := sentry.NewHTTPTransport()
-	transport.Timeout = 2 * time.Second
-
-	if err := sentry.Init(sentry.ClientOptions{
-		Dsn:              sentryDsn,
-		Environment:      utils.GetEnv("ENVIRONMENT", "development"),
-		Debug:            false,
-		Transport:        transport,
-		AttachStacktrace: true,
-		DataCollection:   &sentry.DataCollection{UserInfo: sentry.Set(true)},
-		EnableTracing:    true,
-		TracesSampleRate: 1.0,
-	}); err != nil {
-		log.Errorf("Sentry initialization failed: %v", err)
-		return
-	}
-
-	client := sentry.CurrentHub().Client()
-	if client == nil {
-		log.Error("Sentry client is nil")
-		return
-	}
-
-	logHook := sentrylogrus.NewLogHookFromClient(
-		[]log.Level{log.InfoLevel, log.WarnLevel},
-		client,
-	)
-
-	eventHook := newSentryEventHook([]log.Level{log.ErrorLevel, log.FatalLevel, log.PanicLevel})
-
-	log.AddHook(logHook)
-	log.AddHook(eventHook)
-
-	log.RegisterExitHandler(func() {
-		sentry.Flush(5 * time.Second)
-		logHook.Flush(5 * time.Second)
-	})
-
-	log.Info("Sentry initialized successfully")
-}
-
 func initKeycloak() {
 	baseURL := utils.GetEnv("KEYCLOAK_HOST", "http://localhost:8081")
 	if !strings.HasPrefix(baseURL, "http") {
@@ -124,8 +73,7 @@ func initKeycloak() {
 // @name Authorization
 // @description Bearer token authentication. Use format: Bearer {token}
 func main() {
-	initSentry()
-	defer sentry.Flush(2 * time.Second)
+	defer promptSDK.InitTelemetry("intro-course")()
 
 	databaseURL := getDatabaseURL()
 	log.Debug("Connecting to database at:", databaseURL)
@@ -142,7 +90,6 @@ func main() {
 	query := db.New(conn)
 
 	router := gin.Default()
-	router.Use(sentrygin.New(sentrygin.Options{}))
 	router.Use(utils.CORS())
 	// Gin snapshots the middleware chain when a route is registered, so the audit
 	// middleware has to be in place before any module below registers its routes.
