@@ -91,7 +91,6 @@ jobs:
             APPLE_PRIVATE_KEY_B64=$APPLE_PRIVATE_KEY_B64
             AUDIT_ENABLED=${{ vars.AUDIT_ENABLED || 'false' }}
             AUDIT_INGEST_KEY=${{ secrets.AUDIT_INGEST_KEY }}
-            SENTRY_DSN=${{ vars.SENTRY_DSN || vars.SENTRY_DSN_INTRO_COURSE }}
             EOT
 
             docker compose -f docker-compose.prod.yml --env-file=.env.prod up --pull=always -d
